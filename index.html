@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to get Internet from outside to Egypt and Clients</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070d1a;--bg2:#0d1730;--card:#111c38;--line:#22325c;--txt:#e8eefc;--mut:#9fb0d4;--a:#22d3ee;--b:#6366f1;--c:#f59e0b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f4f7fd;--bg2:#e6edfb;--card:#fff;--line:#d3ddf2;--txt:#0f1b3a;--mut:#4c5d85;--a:#0891b2;--b:#4f46e5;--c:#d97706}}
+:root[data-theme="light"]{--bg:#f4f7fd;--bg2:#e6edfb;--card:#fff;--line:#d3ddf2;--txt:#0f1b3a;--mut:#4c5d85;--a:#0891b2;--b:#4f46e5;--c:#d97706}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--txt);font-family:'Cairo',Tahoma,Arial,sans-serif;line-height:1.9;overflow-x:hidden}
+nav{position:sticky;top:0;z-index:20;display:flex;gap:6px;overflow-x:auto;padding:10px 16px;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav a{color:var(--mut);text-decoration:none;font-size:14px;white-space:nowrap;padding:4px 12px;border-radius:99px;transition:.3s}
+nav a:hover{background:var(--b);color:#fff}
+.hero{position:relative;text-align:center;padding:90px 20px 40px;background:radial-gradient(ellipse at 50% 0,var(--bg2),var(--bg) 70%);overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;opacity:.25;mask-image:radial-gradient(circle at 50% 30%,#000,transparent 70%)}
+.hero>*{position:relative}
+.tag{display:inline-block;border:1px solid var(--a);color:var(--a);padding:2px 16px;border-radius:99px;font-size:13px;animation:pulse 2.5s infinite}
+h1{font-size:clamp(28px,5vw,54px);font-weight:800;line-height:1.35;margin:18px auto;max-width:900px;background:linear-gradient(90deg,var(--a),var(--b),var(--c),var(--a));background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 8s linear infinite}
+.hero p{color:var(--mut);max-width:640px;margin:0 auto}
+svg.map{width:100%;max-width:980px;margin:30px auto 0;display:block}
+.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:26px 0 10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 24px;min-width:130px}
+.stat b{display:block;font-size:28px;color:var(--a)}.stat span{font-size:13px;color:var(--mut)}
+main{max-width:1000px;margin:0 auto;padding:30px 18px 60px}
+section{margin:56px 0}
+h2{font-size:clamp(22px,3vw,32px);font-weight:800;margin-bottom:6px}
+.sub{color:var(--mut);margin-bottom:20px}
+.num{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--a),var(--b));color:#fff;font-weight:800;margin-inline-end:10px;vertical-align:middle}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;transition:.35s}
+.card:hover{transform:translateY(-6px);border-color:var(--a);box-shadow:0 14px 40px -18px var(--a)}
+.card h3{font-size:18px;color:var(--a);margin-bottom:6px}
+ul{padding-inline-start:20px}li{margin:4px 0;color:var(--mut)}li b,p b{color:var(--txt)}
+.note{border-inline-start:4px solid var(--c);background:var(--card);padding:12px 16px;border-radius:10px;color:var(--mut);margin:16px 0}
+.path{direction:ltr;text-align:center;font-family:Consolas,monospace;font-size:14px;background:var(--card);border:1px dashed var(--b);padding:14px;border-radius:12px;color:var(--a);overflow-x:auto;white-space:nowrap}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin:16px 0}
+table{border-collapse:collapse;width:100%;min-width:480px;background:var(--card)}
+th,td{padding:10px 14px;text-align:right;border-bottom:1px solid var(--line);font-size:14px}
+th{background:var(--bg2);color:var(--a)}tr:last-child td{border:0}
+code{direction:ltr;unicode-bidi:embed;background:var(--bg2);padding:0 6px;border-radius:6px;color:var(--c);font-size:13px}
+.steps{counter-reset:s;display:grid;gap:10px}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px 10px 16px;color:var(--mut)}
+.steps div:before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--b);color:#fff;font-size:13px;margin-inline-end:10px}
+footer{text-align:center;color:var(--mut);padding:30px;border-top:1px solid var(--line);font-size:13px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@keyframes flow{to{background-position:300% 0}}
+@keyframes pulse{50%{box-shadow:0 0 0 8px transparent;box-shadow:0 0 18px var(--a)}}
+@keyframes dash{to{stroke-dashoffset:-60}}
+@keyframes wave{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#s0">البداية</a><a href="#s1">1 الكابل البحري</a><a href="#s2">2 النقل الأرضي</a><a href="#s3">3 الروتينج</a><a href="#s4">4 التجميع</a><a href="#s5">5 BNG</a><a href="#s6">6 الوصول</a><a href="#s7">7 البيت</a><a href="#s8">يوتيوب</a>
+</nav>
+
+<header class="hero" id="s0">
+<span class="tag">Submarine Cables • Egypt • WE</span>
+<h1>How to get Internet from outside to Egypt and Clients</h1>
+<p>إزاي مصر بتجيب النت من برا، ووي بتوزعه على العملاء: رحلة الإنترنت من محطة الإنزال لحد البيت بالتفصيل.</p>
+<svg class="map" viewBox="0 0 900 190" aria-hidden="true">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="var(--a)"/><stop offset="1" stop-color="var(--b)"/></linearGradient></defs>
+<path id="p" d="M880 100 C760 20,700 170,580 100 S400 30,300 100 S120 150,30 100" fill="none" stroke="url(#g)" stroke-width="3" stroke-dasharray="10 8" style="animation:dash 2s linear infinite"/>
+<g font-size="13" fill="var(--txt)" text-anchor="middle" font-family="Cairo,Tahoma,sans-serif">
+<circle cx="880" cy="100" r="9" fill="var(--a)"/><text x="880" y="136">كابل بحري</text>
+<circle cx="580" cy="100" r="9" fill="var(--b)"/><text x="580" y="136">محطة إنزال</text>
+<circle cx="300" cy="100" r="9" fill="var(--c)"/><text x="300" y="136">سنترال</text>
+<circle cx="30" cy="100" r="9" fill="var(--a)"/><text x="30" y="136">البيت</text></g>
+<circle r="7" fill="#fff"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+<circle r="7" fill="var(--c)"><animateMotion dur="5s" begin="2.5s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+</svg>
+<div class="stats">
+<div class="stat"><b data-n="900">0</b><span>ألف prefix في جدول BGP</span></div>
+<div class="stat"><b data-n="100">0</b><span>كم بين كل مكرر بحري (تقريباً)</span></div>
+<div class="stat"><b data-n="50">0</b><span>ملّي ثانية لتحويل الحماية</span></div>
+<div class="stat"><b data-n="7">0</b><span>مراحل من البحر للبيت</span></div>
+</div>
+</header>
+
+<main>
+<section class="rv">
+<h2>النت بييجي مصر من فين؟</h2>
+<p class="sub">عن طريق كابلات ألياف ضوئية بحرية في قاع البحر، مش عن طريق أقمار صناعية (نسبتها صغيرة جداً).</p>
+<div class="grid">
+<div class="card"><h3>ليه مصر مهمة؟</h3><p>موقعها بين أوروبا وآسيا وأفريقيا. أغلب الكابلات بتعدي البحر الأحمر وبعدين برًّا من السويس لإسكندرية أو بورسعيد عشان توصل للمتوسط. أي مشكلة فيها بتأثر على دول كتير.</p></div>
+<div class="card"><h3>أشهر الكابلات</h3><ul><li><b>SEA-ME-WE</b> (3 و4 و5 و6)</li><li><b>AAE-1</b>، <b>FLAG</b>، <b>EIG</b>، <b>IMEWE</b></li><li><b>PEACE</b> و<b>2Africa</b> و<b>Africa-1</b></li><li>كابلات لأوروبا (زي ماسيليا وإيطاليا)</li></ul></div>
+<div class="card"><h3>محطات الإنزال</h3><ul><li><b>الإسكندرية</b> (أبو طلعت): المتوسط ← أوروبا</li><li><b>الزعفرانة</b> و<b>رأس غارب</b> والسويس: البحر الأحمر ← آسيا وأفريقيا</li><li>بورسعيد ومرسى مطروح</li></ul></div>
+<div class="card"><h3>المصرية للاتصالات</h3><p>الشركة الأم لـ <b>WE</b>، بتمتلك أو بتدير أغلب محطات الإنزال وبتبيع السعة بالجملة لباقي الشركات.</p></div>
+</div>
+<div class="note">الأسماء والتفاصيل ممكن تتغير بإضافة كابلات جديدة. وتفاصيل شبكة WE الداخلية (أجهزة، إعدادات، VLAN) مش منشورة، فالشرح هنا هو المعتاد في شبكات مزودي الخدمة.</div>
+<div class="path">كابل بحري ← محطة إنزال ← Backbone ← سنترال المنطقة ← الشارع ← البيت</div>
+</section>
+
+<section id="s1" class="rv">
+<h2><span class="num">1</span>الكابل البحري ومحطة الإنزال</h2><p class="sub">الطبقة الفيزيائية</p>
+<div class="grid">
+<div class="card"><h3>الكابل نفسه</h3><ul><li>غالباً <b>8 لـ 24 زوج ألياف</b> في الحديث</li><li>ألياف <b>single-mode</b> على <b>1550nm</b></li><li>كل 60 لـ 100 كم <b>مكرر (Repeater)</b> فيه <b>EDFA</b> بيقوّي الإشارة الضوئية من غير تحويلها لكهرباء</li><li>الكهرباء بتيجي من الشط بتيار <b>DC عالي الجهد</b> عن طريق <b>PFE</b></li></ul></div>
+<div class="card"><h3>جوه محطة الإنزال</h3><ul><li><b>BMH</b>: النقطة اللي الكابل بيطلع منها على الشط</li><li><b>SLTE</b>: أهم جهاز، فيه <b>DWDM</b> (عشرات الأطوال الموجية، كل واحد 100G/200G/400G+)</li><li><b>Coherent modulation</b> زي QPSK و16QAM</li><li><b>FEC</b> لتصحيح أخطاء المسافات الطويلة</li><li><b>OTN</b> (G.709) لتغليف البيانات والمراقبة</li></ul></div>
+</div>
+<div class="note">الخلاصة: لسه مفيش IP هنا، ده نقل ضوئي بحت.</div>
+</section>
+
+<section id="s2" class="rv">
+<h2><span class="num">2</span>النقل الأرضي</h2><p class="sub">من رأس غارب لحد القاهرة والإسكندرية</p>
+<div class="grid">
+<div class="card"><h3>DWDM + ROADM</h3><p>ألياف أرضية بـ DWDM، و<b>ROADM</b> بيوجه الأطوال الموجية لوجهات مختلفة من غير تحويل كهربائي.</p></div>
+<div class="card"><h3>حلقات وحماية</h3><p>طوبولوجيا <b>Ring</b> ولو كابل اتقطع الترافيك يلف من الاتجاه التاني. حماية <b>1+1</b> والتحويل في أقل من <b>50 ملّي ثانية</b>.</p></div>
+<div class="card"><h3>SDH إلى Ethernet</h3><p><b>SDH/SONET</b> (STM-16/64) قديمة لسه موجودة، والاتجاه الحديث <b>100GE / 400GE</b> فوق OTN.</p></div>
+</div>
+</section>
+
+<section id="s3" class="rv">
+<h2><span class="num">3</span>طبقة الـ IP والروتينج</h2><p class="sub">قلب الشبكة: هنا الإشارة الضوئية بتتحول لـ Packets على Border/Core Routers بسرعة 100G/400G</p>
+<div class="grid">
+<div class="card"><h3>IGP</h3><p><b>IS-IS</b> أو <b>OSPF</b> كل راوتر بيعرف شكل الشبكة ويحسب أقصر مسار. و<b>BFD</b> بيكشف انقطاع الوصلة في ملّي ثواني.</p></div>
+<div class="card"><h3>MPLS</h3><p>الباكيت بياخد <b>Label</b> ويتحول بسرعة. التوزيع بـ <b>LDP</b> و<b>RSVP-TE</b> و<b>Segment Routing</b>. بيدي Traffic Engineering وFast Reroute.</p></div>
+<div class="card"><h3>BGP (الأهم)</h3><ul><li><b>eBGP</b> مع الـ Transit: جدول الإنترنت الكامل (+900 ألف prefix)</li><li><b>eBGP</b> مع الـ Peering والـ CDNs (جوجل، ميتا، نتفليكس)</li><li><b>iBGP</b> مع Route Reflectors</li><li>كل شركة لها <b>ASN</b></li><li>التحكم: Local Preference وMED وAS-Path prepending وCommunities</li><li>الأمان: <b>RPKI/ROA</b> لمنع BGP hijacking</li></ul></div>
+<div class="card"><h3>IXP (EG-IX)</h3><p>نقطة تبادل في مصر، الشركات بتتبادل الترافيك المحلي بـ BGP peering من غير ما يخرج برا مصر. وسيرفرات <b>CDN</b> جوه مصر بتسرّع المحتوى وبتقلل الضغط على الكابلات الدولية.</p></div>
+</div>
+</section>
+
+<section id="s4" class="rv">
+<h2><span class="num">4</span>شبكة التجميع (Metro)</h2><p class="sub">من القلب لحد السنترالات في المناطق</p>
+<div class="grid">
+<div class="card"><h3>Metro Ethernet + MPLS</h3><p>نقل الترافيك بين القلب والسنترالات.</p></div>
+<div class="card"><h3>VLAN و Q-in-Q</h3><p><b>802.1Q</b> و<b>802.1ad</b>: تغليف مزدوج لفصل ترافيك العملاء والخدمات.</p></div>
+<div class="card"><h3>EVPN / VPLS</h3><p>توصيل شبكات Layer 2 عبر MPLS.</p></div>
+<div class="card"><h3>QoS بـ DSCP</h3><p>أولويات: صوت وفيديو أعلى من التحميل.</p></div>
+</div>
+</section>
+
+<section id="s5" class="rv">
+<h2><span class="num">5</span>الـ BNG/BRAS: بوابة العميل</h2><p class="sub">الجهاز اللي بيتعامل مع كل عميل بشكل فردي</p>
+<h3 style="margin:10px 0">PPPoE (RFC 2516): الأشهر في مصر</h3>
+<div class="steps">
+<div><b>PADI / PADO / PADR / PADS</b>: اكتشاف الـ BNG</div>
+<div><b>LCP</b>: التفاوض على إعدادات الوصلة</div>
+<div><b>PAP أو CHAP</b>: التحقق من الهوية (اسم المستخدم والباسورد في الراوتر)</div>
+<div><b>IPCP</b>: إعطاء الـ IP والـ DNS</div>
+</div>
+<p class="sub" style="margin-top:10px">أو <b>IPoE + DHCP</b> كبديل أحدث من غير PPP.</p>
+<div class="grid">
+<div class="card"><h3>AAA عن طريق RADIUS</h3><ul><li><b>Authentication</b>: المستخدم موجود وله حق؟</li><li><b>Authorization</b>: الباقة والسرعة</li><li><b>Accounting</b>: حساب الاستهلاك (الـ Quota)</li><li><b>CoA</b>: تغيير السرعة لحظياً لما الباقة تخلص</li></ul></div>
+<div class="card"><h3>التحكم والعناوين</h3><ul><li><b>Policing/Shaping</b> حسب الباقة، وQoS</li><li>IPv4 بـ <b>CGNAT</b> (NAT44) على <code>100.64.0.0/10</code> (RFC 6598)</li><li>IPv6 بـ <b>DHCPv6 Prefix Delegation</b></li><li>DS-Lite / NAT64 كتقنيات انتقالية</li></ul></div>
+</div>
+</section>
+
+<section id="s6" class="rv">
+<h2><span class="num">6</span>شبكة الوصول: آخر خطوة</h2>
+<h3 style="margin:10px 0;color:var(--a)">أ) ADSL / VDSL على سلك النحاس</h3>
+<div class="tw"><table><tr><th></th><th>ADSL2+</th><th>VDSL2</th></tr><tr><td>المعيار</td><td>ITU G.992.5</td><td>ITU G.993.2</td></tr><tr><td>أقصى سرعة نظرياً</td><td>~24 Mbps</td><td>~100+ Mbps (أكتر مع Vectoring)</td></tr><tr><td>المسافة</td><td>بعيد نسبياً (كم)</td><td>قصير (مئات الأمتار)</td></tr></table></div>
+<ul><li><b>DSLAM</b> في السنترال أو الكابينة بيقسم الترددات لقنوات (<b>DMT</b>)</li><li>السلك بيشيل صوت وداتا بترددات مختلفة، والـ <b>Splitter</b> بيفصلهم</li><li>التغليف قديماً <b>ATM</b> (VPI/VCI) وحالياً <b>PTM/Ethernet</b></li><li><b>Attenuation</b> و<b>SNR</b> مقياس جودة الخط، و<b>Vectoring</b> بيقلل الـ Crosstalk</li></ul>
+<h3 style="margin:24px 0 10px;color:var(--a)">ب) الفايبر FTTH بتقنية GPON</h3>
+<div class="grid">
+<div class="card"><h3>المكونات</h3><ul><li><b>OLT</b> في السنترال</li><li><b>ODN</b>: ألياف + Splitters سلبية بدون كهرباء</li><li><b>ONT/ONU</b> عند العميل</li><li>المعيار <b>G.984</b> (و<b>XGS-PON</b> G.9807 للأحدث)</li></ul></div>
+<div class="card"><h3>الأطوال الموجية والسرعة</h3><ul><li><b>1490nm</b> Downstream</li><li><b>1310nm</b> Upstream</li><li><b>1550nm</b> اختياري للتلفزيون</li><li>تقسيم <b>1:32 أو 1:64</b>، السرعة 2.5G نازل / 1.25G طالع مشتركة</li></ul></div>
+<div class="card"><h3>إزاي بيتفادى التصادم</h3><ul><li>Downstream: broadcast مشفر <b>AES</b>، وكل ONT يفك باكيتاته بس</li><li>Upstream: <b>TDMA</b> وكل ONT له time slot، توزيعه بـ <b>DBA</b></li><li><b>Ranging</b>: قياس المسافة لضبط التوقيت</li></ul></div>
+<div class="card"><h3>الإدارة والموصلات</h3><ul><li>التسجيل بالـ <b>Serial Number</b> أو Password</li><li>التحكم عن بعد بـ <b>OMCI</b></li><li>ليف <b>G.652D</b> وموصلات <b>SC/APC</b> الخضراء (زاوية 8°)</li></ul></div>
+</div>
+</section>
+
+<section id="s7" class="rv">
+<h2><span class="num">7</span>جوه بيتك</h2>
+<div class="path">ONT (أو مودم DSL) ← Router ← أجهزتك (Wi-Fi / كابل)</div>
+<div class="grid" style="margin-top:16px">
+<div class="card"><h3>الراوتر بيعمل</h3><ul><li><b>PPPoE client</b> بحسابك</li><li><b>NAT</b> وDHCP server (192.168.1.x) وDNS forwarder</li><li>Wi-Fi بمعايير <b>802.11ac/ax</b></li></ul></div>
+<div class="card"><h3>Double NAT</h3><p>NAT في الراوتر + <b>CGNAT</b> عند WE، وده سبب مشاكل فتح البورتات والـ gaming والكاميرات.</p></div>
+</div>
+</section>
+
+<section id="s8" class="rv">
+<h2>مثال عملي: لما تفتح يوتيوب</h2>
+<div class="steps">
+<div><b>DNS</b>: جهازك ← الراوتر ← DNS الخاص بـ WE (أو 8.8.8.8) ← IP السيرفر</div>
+<div><b>TCP Handshake</b>: SYN ← SYN-ACK ← ACK</div>
+<div><b>TLS Handshake</b>: تشفير الاتصال (HTTPS)</div>
+<div><b>HTTP/2 أو QUIC (HTTP/3)</b>: طلب الفيديو</div>
+<div>الباكيت: جهازك ← الراوتر (NAT) ← ONT ← GPON ← OLT ← MPLS ← BNG (CGNAT) ← Core ← <b>Google Global Cache داخل مصر</b> (غالباً)</div>
+<div>لو المحتوى مش محلي: <b>eBGP</b> ← البوابة الدولية ← الكابل البحري ← أوروبا/أمريكا</div>
+</div>
+<h3 style="margin:28px 0 10px">ملخص الطبقات</h3>
+<div class="tw"><table><tr><th>الطبقة</th><th>التقنية/البروتوكول</th></tr>
+<tr><td>فيزيائية (بحري)</td><td>DWDM, EDFA, Coherent optics</td></tr><tr><td>نقل</td><td>OTN, ROADM, 100/400GE</td></tr><tr><td>روتينج</td><td>IS-IS/OSPF, MPLS, SR, BGP, BFD</td></tr><tr><td>تجميع</td><td>VLAN, Q-in-Q, EVPN/VPLS</td></tr><tr><td>مصادقة وإدارة</td><td>PPPoE, RADIUS, DHCP, CGNAT</td></tr><tr><td>وصول</td><td>ADSL/VDSL, GPON</td></tr><tr><td>منزلي</td><td>NAT, DHCP, Wi-Fi</td></tr></table></div>
+<h3 style="margin:28px 0 10px">ليه النت ساعات بيبطأ أو يقطع؟</h3>
+<ul><li><b>قطع كابل بحري</b> في البحر الأحمر: الترافيك بيتحول لمسارات تانية</li><li><b>ضغط ساعات الذروة</b> بالليل على نفس السعة</li><li><b>مشاكل الوصلة الأخيرة</b>: نحاس قديم أو كابينة محملة زيادة أو الراوتر</li></ul>
+</section>
+</main>
+<footer>How to get Internet from outside to Egypt and Clients</footer>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+document.querySelectorAll('[data-n]').forEach(el=>{const t=+el.dataset.n;let i=0;const f=()=>{i+=Math.ceil(t/40);if(i>=t){el.textContent=t;return}el.textContent=i;requestAnimationFrame(f)};f()});
+</script>
+</body>
+</html>
